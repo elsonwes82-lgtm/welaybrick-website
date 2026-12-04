@@ -9,7 +9,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <style>
         :root {
@@ -422,6 +422,91 @@
                 transition: none;
             }
         }
+        /* ================= FUTURISTIC THEME ================= */
+        :root {
+            --charcoal: #0d1117;
+            --panel: #151b23;
+            --line: rgba(216, 176, 106, 0.18);
+            --brick: #c8552f;
+            --mortar: #e0b46a;
+            --stone: #151b23;
+            --text: #e6e9ec;
+            --muted: #9aa4ae;
+            --white: #ffffff;
+            --display: "Chakra Petch", "Space Grotesk", sans-serif;
+        }
+        body {
+            font-family: "Space Grotesk", Arial, sans-serif;
+            color: var(--text);
+            background:
+                linear-gradient(var(--line) 1px, transparent 1px) 0 0 / 48px 48px,
+                linear-gradient(90deg, var(--line) 1px, transparent 1px) 0 0 / 48px 48px,
+                var(--charcoal);
+            background-attachment: fixed;
+        }
+        h1, h2, h3, .wordmark, .button, .nav a, figcaption, cite {
+            font-family: var(--display);
+            font-stretch: normal;
+        }
+        h1, h2 { text-transform: uppercase; letter-spacing: 0.02em; font-weight: 700; }
+        h3 { font-weight: 600; letter-spacing: 0.01em; }
+        .section-title::before {
+            content: "// ";
+            color: var(--mortar);
+        }
+        .topbar {
+            background: rgba(13, 17, 23, 0.72);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--line);
+            box-shadow: 0 1px 0 rgba(224, 180, 106, 0.35), 0 8px 30px rgba(0,0,0,0.4);
+        }
+        .wordmark { font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+        .wordmark::first-letter { color: var(--mortar); }
+        .nav a { text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.12em; }
+        .nav .call, .button {
+            border-radius: 0;
+            clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            transition: background .2s, box-shadow .2s, color .2s;
+        }
+        .button:hover, .nav .call:hover { box-shadow: 0 0 24px rgba(200, 85, 47, 0.7); }
+        .button.ghost { border-color: var(--mortar); color: var(--mortar); }
+        .button.ghost:hover { background: var(--mortar); color: var(--charcoal); }
+        .hero::after {
+            background:
+                linear-gradient(to top, rgba(13,17,23,0.96) 0%, rgba(13,17,23,0.5) 50%, rgba(13,17,23,0.1) 100%);
+        }
+        .hero h1 {
+            text-shadow: 0 0 30px rgba(224, 180, 106, 0.25);
+        }
+        .hero p { color: #cfd5da; }
+        .services, .more { background: rgba(21, 27, 35, 0.85); }
+        .service-list, .service-list li { border-color: var(--line); border-width: 1px; }
+        .service-list li { transition: background .2s, padding .2s; }
+        .service-list li:hover { background: rgba(224,180,106,0.05); padding-left: 14px; }
+        .service-list h3 { color: var(--white); }
+        .service-list p { color: var(--muted); }
+        .zoom {
+            border: 1px solid var(--line);
+            border-radius: 0;
+            clip-path: polygon(16px 0, 100% 0, 100% calc(100% - 16px), calc(100% - 16px) 100%, 0 100%, 0 16px);
+        }
+        .zoom:hover { box-shadow: 0 0 0 1px var(--mortar); }
+        figcaption { color: var(--muted); border-left: 2px solid var(--brick); font-weight: 500; letter-spacing: 0.03em; }
+        .stars { color: var(--mortar); text-shadow: 0 0 12px rgba(224,180,106,0.6); }
+        .review-grid blockquote {
+            background: rgba(21, 27, 35, 0.9);
+            border: 1px solid var(--line);
+            border-left: 3px solid var(--brick);
+            border-radius: 0;
+        }
+        .review-grid cite { color: var(--mortar); letter-spacing: 0.08em; text-transform: uppercase; }
+        .contact { background: transparent; }
+        .contact h2 { text-shadow: 0 0 30px rgba(200, 85, 47, 0.35); }
+        footer { background: transparent; border-top: 1px solid var(--line); color: var(--muted); }
+        dialog button { border-radius: 0; font-family: var(--display); text-transform: uppercase; letter-spacing: .1em; }
     </style>
 </head>
 
